@@ -13,8 +13,7 @@ This code is the result of following [A Practical Guide to Building a Falcon Fou
 
 ## Prerequisites
 
-- Falcon Insight XDR or Falcon Prevent (one app)
-- Falcon Next-Gen SIEM or Falcon Foundry (1+ apps depending on entitlement)
+- Falcon Insight XDR, Falcon Next-Gen SIEM, or Falcon Foundry. The base [execution entitlement tier](https://docs.crowdstrike.com/access?ft:originId=oe5fed33) includes 10,000 action executions a month and 1 GB of collection storage.
 - The latest version of the Foundry CLI (instructions below)
 
 ### Install the Foundry CLI
